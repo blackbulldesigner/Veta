@@ -18,4 +18,4 @@ Cinco programas gratis y ligeros para Windows 10 y 11. Aquí solo están los ins
 - Nácar pide permiso de administrador y apaga la revisión de firmas de los efectos de audio de Windows. Al desinstalarlo, vuelve a como estaba.
 - `sha256.txt` sirve para comprobar que tu descarga está completa.
 
-Nácar usa nnnoiseless, basado en RNNoise. Su aviso está en [TERCEROS.txt](TERCEROS.txt).
+Gratis, pero no es de código abierto. Las piezas de terceros y sus licencias están en [TERCEROS.txt](TERCEROS.txt).
