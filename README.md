@@ -1,16 +1,16 @@
-# Veta
+# Mena
 
 Cinco programas gratis y ligeros para Windows 10 y 11. Aquí solo están los instaladores.
 
 | Programa | Para qué sirve |
 | --- | --- |
-| **Kairo** | Guarda clips de tus juegos |
-| **Onix** | Menú, buscador, notch y dock |
-| **Cuarzo** | Deja lista una PC nueva o recién formateada |
-| **Nácar** | Limpia tu voz en el micrófono |
-| **Ópalo** | Acomoda tu PC según lo que vas a hacer |
+| **Mena Kairo** | Guarda clips de tus juegos |
+| **Mena Onix** | Menú, buscador, notch y dock |
+| **Mena Cuarzo** | Deja lista una PC nueva o recién formateada |
+| **Mena Nácar** | Limpia tu voz en el micrófono |
+| **Mena Ópalo** | Acomoda tu PC según lo que vas a hacer |
 
-**VetaSetup** instala los que elijas con un solo archivo. Bájalo en **Releases**.
+**MenaSetup** instala los que elijas con un solo archivo. Bájalo en **Releases**.
 
 ## Antes de instalar
 
